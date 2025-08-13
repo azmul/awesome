@@ -1,0 +1,26 @@
+meta {
+  name: Send MEssagessss
+  type: http
+  seq: 2
+}
+
+post {
+  url: https://graph.facebook.com/v22.0/748422598353643/messages
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "messaging_product": 'whatsapp',
+    "to": '8801734240825',
+    "type": 'text',
+    "text": {
+      "body": 'New Message from here'
+    }
+  }
+}
+
+settings {
+  encodeUrl: true
+}
